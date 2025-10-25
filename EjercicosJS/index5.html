@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 5 - Contador de clics</title>
+</head>
+<body style="text-align:center; font-family: Arial; margin-top: 50px;">
+  <button onclick="contar()">Haz clic</button>
+  <p id="contador">Clics: 0</p>
+
+  <script>
+    let contador = 0;
+    function contar() {
+      contador++;
+      document.getElementById("contador").innerText = "Clics: " + contador;
+    }
+  </script>
+</body>
+</html>

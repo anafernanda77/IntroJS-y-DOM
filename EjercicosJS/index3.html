@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 3 - Mostrar/Ocultar imagen</title>
+</head>
+<body style="text-align:center; font-family: Arial; margin-top: 50px;">
+  <img src="img/LATIN MAFIA “TODOS LOS DÍAS TODO EL DÍA”.jpg" alt="Imagen ejemplo" id="imagen">
+  <br><br>
+  <button onclick="mostrarOcultar()">Mostrar / Ocultar imagen</button>
+
+  <script>
+    function mostrarOcultar() {
+      const img = document.querySelector("#imagen");
+      if (img.style.display === "none") {
+        img.style.display = "block";
+      } else {
+        img.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>
